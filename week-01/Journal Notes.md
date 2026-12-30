@@ -6,9 +6,18 @@ alias k=kubectl
 source <(kubectl completion bash)
 complete -o default -F __start_kubectl k
 ```
+## Exam: switch context at the start of EVERY question
+```bash
+k config use-context <name-from-the-question>
+```
+
+## Set default namespace (optional, `-n <ns>` per command is safer)
+```bash
+k config set-context --current --namespace=dev
+k config view --minify | grep namespace
+```
 
 ---
-
 
 ## To Create a Deployment File
 Create a pod manifest file:
